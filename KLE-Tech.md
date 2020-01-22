@@ -12,3 +12,4 @@ KLE Technological University (KLE Tech) has its roots in one of the premier engi
 ![tretre](https://smsr.kletech.ac.in/admin/uploads/about_us_images/57fd60284cfae6f3a60f842558b2b0cc.jpg)
 
 ***
+![kle](https://github.com/Nandish-Humbi/demo-1/blob/master/KLE%20image.jpg?raw=true)
